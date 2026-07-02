@@ -1,0 +1,7 @@
+/* Kaliteli bir oyun atmosferi için parlama efektleri */
+body {
+    background: radial-gradient(circle at center, #1e1b4b 0%, #020617 100%);
+}
+.minimal-shadow {
+    box-shadow: 0 0 20px rgba(6, 182, 212, 0.1);
+}
